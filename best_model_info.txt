@@ -1,0 +1,5 @@
+BEST MODEL: TF-IDF (Unigrams) + Support Vector Machine (SVM)
+Accuracy: 0.9400
+Precision: 0.9444
+Recall: 0.9350
+F1-Score: 0.9397
